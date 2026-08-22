@@ -1,0 +1,33 @@
+
+body{
+background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqPjyV5LCVOBy2-ahcskXu_rDr0gR6E9q1h0eWb4wwtw&s=10");
+}
+
+h1{
+font-size: 150px;
+color: lightblue;
+text-align: center;
+text-decoration: wavy underline;
+text-shadow: 8px 12px gold;
+}
+
+h3{
+background-color: lightblue;
+font-size: 40px;
+}
+
+img{
+width: 200px;
+height: 200px;
+float: right;
+border-style: dashed;
+padding: 30px;
+border-color: pink;
+}
+
+p{
+text-align: left;
+color: black;
+font-size: 40px;
+}
+
